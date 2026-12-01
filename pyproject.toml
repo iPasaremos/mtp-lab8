@@ -1,0 +1,15 @@
+[project]
+name = "mtp-lab8"
+version = "0.1.0"
+description = "Учебный расчёт времени чтения через FastAPI и CLI"
+authors = [{ name = "Михальченко Дмитрий Евгеньевич" }]
+readme = "README.md"
+requires-python = ">=3.12,<4"
+dependencies = []
+
+[tool.poetry]
+packages = [{ include = "mtp_lab8", from = "src" }]
+
+[build-system]
+requires = ["poetry-core>=2.0,<3"]
+build-backend = "poetry.core.masonry.api"
