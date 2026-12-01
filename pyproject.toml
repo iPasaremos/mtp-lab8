@@ -13,3 +13,6 @@ packages = [{ include = "mtp_lab8", from = "src" }]
 [build-system]
 requires = ["poetry-core>=2.0,<3"]
 build-backend = "poetry.core.masonry.api"
+
+[tool.poetry.group.dev.dependencies]
+pytest = ">=8,<10"
